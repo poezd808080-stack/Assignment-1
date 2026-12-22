@@ -10,4 +10,16 @@ import java.util.Scanner;public class Main {
             System.out.println("Employee " + (i + 1));
         }
     }
+
+    public static void main(String[] args) {
+        Employee employee = new Employee();
+        employee.setFirstname("Emma");
+        employee.setLastname("Wilson");
+        employee.setSalary(350000.0);
+
+        System.out.println(employee.getId());
+        System.out.println(employee.getFirstname());
+        System.out.println(employee.getLastname());
+        System.out.println(employee.getSalary());
+    }
 }

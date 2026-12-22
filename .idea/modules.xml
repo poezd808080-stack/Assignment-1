@@ -3,6 +3,7 @@
   <component name="ProjectModuleManager">
     <modules>
       <module fileurl="file://$PROJECT_DIR$/EmployeeManagementSystem.iml" filepath="$PROJECT_DIR$/EmployeeManagementSystem.iml" />
+      <module fileurl="file://$PROJECT_DIR$/../ProductManageSystem/ProductManageSystem/ProductManageSystem.iml" filepath="$PROJECT_DIR$/../ProductManageSystem/ProductManageSystem/ProductManageSystem.iml" />
     </modules>
   </component>
 </project>
